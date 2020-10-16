@@ -16,11 +16,11 @@ BlueJ Design
 
 
 ## App01 Class Diagram
-
+![](https://media.discordapp.net/attachments/670992156063825930/766586322613567498/unknown.png?width=719&height=543)
 
 
 ## UML Class Diagram
-
+![](https://github.com/BNU-CO452/BlueJ-Apps/raw/master/images/UML%20App01%20Lab%20Class%202.jpg)
 
 ## Testing
 
