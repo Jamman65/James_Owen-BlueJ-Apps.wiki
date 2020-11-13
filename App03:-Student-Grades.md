@@ -25,8 +25,8 @@ Marks 40 - 49 = D
 Marks 50 - 59 = C
 Marks 60 - 69 = B
 Marks 70 - 100 = A
-Design
-Class Diagram
+##Design
+##Class Diagram
 
 Testing
 
