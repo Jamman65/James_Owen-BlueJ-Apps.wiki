@@ -25,9 +25,7 @@ BlueJ Design
 ## Testing
 
 
-[Requirements Testing Part 1](https://github.com/Jamman65/James_Owen-BlueJ-Apps/tree/master/lab-classes-courseadded-JamesOwen-copy)
-Requirements Testing Part 2
-
+[Requirements Testing Part 1 and 2](https://github.com/Jamman65/James_Owen-BlueJ-Apps/tree/master/lab-classes-courseadded-JamesOwen-copy
 These links should go the the testing files in the repository code
 
 ## Evaluation
