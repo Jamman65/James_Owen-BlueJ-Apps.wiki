@@ -23,6 +23,9 @@ Create a TicketMachine and use it to purchase all three tickets. Make sure that 
 ## Design
 ![](https://cdn.discordapp.com/attachments/670992156063825930/768441563939864666/unknown.png)
 
+## Testing
+[Testing for ticket machine](https://github.com/Jamman65/James_Owen-BlueJ-Apps/blob/master/better-ticket-machine-JO-updated/ticketmachine%20test.txt)
+
 ## Evaluation
 1. Each ticket that has been created is included with a destination, cost and the date is printed when it's purchased by the user
 2. All the tickets are available to be printed by the user so that the user can select the correct ticket
