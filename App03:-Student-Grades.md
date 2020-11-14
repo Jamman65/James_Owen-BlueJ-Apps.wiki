@@ -26,11 +26,12 @@ The application must have the following features
 * Marks 60 - 69 = B
 * Marks 70 - 100 = A
 ## Design
+
 ## Class Diagram
 
-Testing
+## Testing
+[Testing for student grades](https://github.com/Jamman65/James_Owen-BlueJ-Apps/blob/master/studentGrades/studentgrades%20testing.txt)
 
-
-Evaluation
+## Evaluation
 
 
