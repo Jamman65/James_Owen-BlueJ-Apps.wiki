@@ -26,7 +26,7 @@ The application must have the following features
 * Marks 60 - 69 = B
 * Marks 70 - 100 = A
 ## Design
-
+![](https://cdn.discordapp.com/attachments/670992156063825930/777161073593679892/unknown.png)
 ## Class Diagram
 
 ## Testing
