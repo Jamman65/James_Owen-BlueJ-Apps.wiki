@@ -27,7 +27,7 @@ Printing all the stock
 Printing All Projects
 
 ## Design
-
+![](https://cdn.discordapp.com/attachments/670992156063825930/777160465906008134/unknown.png)
 ## Class Diagram
 
 ## UML Design
