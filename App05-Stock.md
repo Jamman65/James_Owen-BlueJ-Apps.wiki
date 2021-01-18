@@ -9,6 +9,7 @@ This application uses the StockManager and Product classes from App04 and adds a
 The InputReader class is there to assist simple user input in the terminal window sometimes referred to as the console or command window.
 
 ## Class Diagram
+![](https://media.discordapp.net/attachments/670992156063825930/800799495281311754/unknown.png?width=650&height=676)
 
 ## Requirements
 ## Feature Stage 1 - User Output
