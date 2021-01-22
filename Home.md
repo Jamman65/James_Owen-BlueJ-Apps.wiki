@@ -10,3 +10,4 @@ Course Work Part A
 3. [App03: Student Grades](https://github.com/Jamman65/James_Owen-BlueJ-Apps/wiki/App03:-Student-Grades)
 4. [App04: Product](https://github.com/Jamman65/James_Owen-BlueJ-Apps/wiki/App04:-Product)
 5. [App05: Stock](https://github.com/Jamman65/James_Owen-BlueJ-Apps/wiki/App05-Stock)
+6. [App06: Zuul Game](https://github.com/Jamman65/James_Owen-BlueJ-Apps/wiki/App06-Zuul-Game)
