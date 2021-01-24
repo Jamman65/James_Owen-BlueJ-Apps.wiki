@@ -27,7 +27,7 @@ The application must have the following features
 * Marks 70 - 100 = A
 ## Design
 ![](https://cdn.discordapp.com/attachments/670992156063825930/777161073593679892/unknown.png)
-## Class Diagram
+
 
 ## Testing
 [Testing for student grades](https://github.com/Jamman65/James_Owen-BlueJ-Apps/blob/master/studentGrades/studentgrades%20testing.txt)
