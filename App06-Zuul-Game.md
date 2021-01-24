@@ -63,19 +63,30 @@ Each member of the team must product at least 10 Black Box tests and a minimum o
 
 ## Game Walkthroughs (Testing 40% of total)
 To test the game each member of the team must produce one example walkthrough of playing the game such as the one shown below. These walkthroughs should include
+[Testing for all of the games features such as ](https://github.com/Jamman65/James_Owen-BlueJ-Apps/tree/master/Zuul%20Game/Testing)
+* Winning the game
+* Entering all the rooms
+* Using all command words
+* Losing the game
+* Taking all items
+* Using all items
+* Gathering all the score
 
-1.Going into each of the rooms
-2. Winning the game
-3. Losing the game
-4. Picking up each item
-5. Using each item
-6. Using each command word
-7. Updating the player status and score
 ## Example Game
-
+![](https://cdn.discordapp.com/attachments/670992156063825930/802895644715909160/unknown.png)
 ## Programming Issues (20 marks for 10 issues)
-Each member of the team must have posted at least 3 issues and a total of 10 issues
+Some of the issues that I encountered during this project are:
+* coding the food to be usable when the player has taken it which was solved by making the food be used when it is picked up and restores some of the player's energy
+* coding the water to replenish the player's energy which was solved by making the water be used when the player fills up their bottle and this restores some energy
+* coding the key to be used which was solved by changing the unlocked boolean to true when the player takes the key
+* connecting the rooms together which was solved by implementing all of the direction commands that the player can use to move around
+* coding the loss of water and food which was solved by creating a variable that would lower the amount of food and water that the player has by a certain amount when they move 
+* coding how the player would lose the game which was solved by making a variable that would show the game over screen if the player's energy has gone below a certain threshold and this is the same for food and water
+* adding items to certain rooms which was solved by setting the room to spawn with the desired item for example there will always be a key inside the house
 
 ## Application Evaluation (10 Marks for 5 improvements)
-An evaluation with list of at least 5 ways the game can be improved or extended.
-
+An evaluation with a list of at least 5 ways the game can be improved or extended.
+* The game could be improved by adding more items for the player to collect to make their playthrough more enjoyable
+* The game could benefit from the rooms being randomly generated each time the game is started to make the game less linear
+* The game could be extended by making multiple ways for the player to win or lose for example the player could die from a trap 
+* The game could be improved by making the items randomly generated to be placed in different rooms so that the player won't know where they are all the time
