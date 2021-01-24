@@ -28,9 +28,8 @@ Printing All Projects
 
 ## Design
 ![](https://cdn.discordapp.com/attachments/670992156063825930/777160465906008134/unknown.png)
-## Class Diagram
 
-## UML Design
+
 
 ## Testing
 [Product Testing](https://github.com/Jamman65/James_Owen-BlueJ-Apps/blob/master/products/product%20testing.txt)
