@@ -35,19 +35,7 @@ Search and print a list of products based on part of the product name
 Low Stock print a list of products whose stock levels are low (between 1 and 5)
 Re-Stock Re-stock all the low stock items up to a set minimum level (between 1 and 10)
 Quit the application
-## Program Design
-## UML: Use Case Diagram
 
-
-## UML: Class Diagram (10 marks)
-## Visual Paradigm
-Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that can generate code from diagrams and diagrams from code. Only the Standard Edition and above can create a class diagram from java code. So you can use that by downloading and installing the 1 month free trial edition or use the Enterprise Edition from BucksAnywhere.
-
-Please watch this video How to Create Class and Use Case Diagrams using Visual Paradigm
-
-
-
-## UML: Class Diagram
 
 ## Testing
 ## Black Box Testing (10 marks)
@@ -73,7 +61,7 @@ The student must complete the following black box tests. The actual product name
 | 16      	| Search Product               	| name = "Samsung"                      	| 2 Products Listed  	|  2 products listed             	|          	|
 | 17      	| Low Stock                    	| amount = 2                            	| 6 Products Listed 	|  6 products listed             	|          	|
 
-The student must provide a link to a text file recording (or recordings) of this testing from a terminal window
+
 
 [Tests 1 to 7](https://github.com/Jamman65/James_Owen-BlueJ-Apps/blob/master/Stock/app05-stock/test%20part%201.txt)
 [Tests 8 to 17](https://github.com/Jamman65/James_Owen-BlueJ-Apps/blob/master/Stock/app05-stock/test%20part%202.txt)
@@ -81,8 +69,8 @@ The student must provide a link to a text file recording (or recordings) of this
 ## Evaluation (10 Marks)
 Imagine that Amazon were considering switching to use your java application, name the 5 most important features that you would need to add in order for it to be useable to Amazon
 
-* Feature 1
-* Feature 2
-* Feature 3
-* Feature 4
-* Feature 5
+* Adding a way to buy multiple items at the same time
+* Adding a way for when an item has been bought it will show related items which could be bought 
+* Adding prices for all of the items so that all of the sold products can be stored properly and bought properly 
+* Adding a way to deliver multiple products with different ids at the same time
+* 
